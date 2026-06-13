@@ -1,0 +1,24 @@
+# raw data
+data/raw/
+*.zip
+*.csv
+
+# large processed data
+data/processed/recent_data.parquet
+data/processed/eda_sample.parquet
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# jupyter
+.ipynb_checkpoints/
+
+# mlflow runtime files
+mlflow/mlruns/
+mlflow/*.db
+
+# system
+.DS_Store
